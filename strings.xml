@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Check-in Lokasi</string>
+    <string name="subtitle">Mencatat lokasimu sendiri secara berkala. Selalu ada notifikasi saat aktif, dan bisa dihentikan kapan saja.</string>
+</resources>
